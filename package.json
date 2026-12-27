@@ -1,0 +1,28 @@
+{
+  "name": "krikbuzz-live",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Krikbuzz Live: a live cricket match centre with AI",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix client",
+    "dev": "node server/src/index.js",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "NODE_ENV=production node server/src/index.js",
+    "test": "node --test server/test/*.test.js",
+    "test:contract": "node --test server/test/contract.test.js",
+    "loadtest": "node server/test/loadtest.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "compression": "^1.8.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "firebase-admin": "^14.7.0",
+    "jsonwebtoken": "^9.0.2",
+    "ws": "^8.18.0"
+  }
+}
