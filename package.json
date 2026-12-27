@@ -7,7 +7,7 @@
     "install:all": "npm install && npm install --prefix client",
     "dev": "node server/src/index.js",
     "dev:client": "npm run dev --prefix client",
-    "build": "npm run build --prefix client",
+    "build": "npm install --prefix client --include=dev && npm run build --prefix client",
     "start": "NODE_ENV=production node server/src/index.js",
     "test": "node --test server/test/*.test.js",
     "test:contract": "node --test server/test/contract.test.js",
